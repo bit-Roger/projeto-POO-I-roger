@@ -22,4 +22,14 @@ public class ContaCorrente extends Conta
     {
         return super.toString()+"\nLimite: R$"+limite;
     }
+
+    public double definirLimite()
+    {
+        return limite;
+    }
+
+    public double saldoTotal()
+    {
+        return getSaldo() + limite;
+    }
 }

@@ -34,6 +34,11 @@ public class Conta
     {
         this.saldo = saldo;
     }
+    public Conta(int agencia, int numero) 
+    {
+        this.agencia = agencia;
+        this.numero = numero;
+    }
 
     public Conta(int agencia, int numero, double saldo) 
     {
@@ -44,7 +49,8 @@ public class Conta
     
     // Sobrescreve a função do tostring com o Override
     @Override
-    public String toString (){
+    public String toString ()
+    {
       return "Conta: \nNumero da Agencia: "+getAgencia()+"\n"
               +"Numero da conta: "+getNumero()+"\n"+ "Saldo: R$"+getSaldo();
     }

@@ -12,6 +12,7 @@ public class Main
         
         System.out.println("O saldo da conta 1 é:"+ c1.getSaldo());
         System.out.println("O saldo da conta 2 é:"+ c2.getSaldo());
-        System.out.println("O saldo da conta 2 é:"+ cc3.getSaldo());
+        System.out.println("O limite da conta 3 é:"+ cc3.definirLimite()+"\nE o saldo da conta 3 é:"+ cc3.getSaldo());
+        System.out.println("Juntos são:"+ cc3.saldoTotal());
     }
 }
