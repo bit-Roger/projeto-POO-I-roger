@@ -42,7 +42,7 @@ public class Conta
         this.saldo = saldo;    
     }
     
-    // Sobrescreve a função do tostring com o override
+    // Sobrescreve a função do tostring com o Override
     @Override
     public String toString (){
       return "Conta: \nNumero da Agencia: "+getAgencia()+"\n"
@@ -51,13 +51,13 @@ public class Conta
     
     void creditar(double valor)
     {
-        saldo = saldo+valor;
+        this.saldo+= valor;
     }
     boolean debitar(double valor)
     {
         if(valor >0 && valor <= saldo)
         {
-            saldo = saldo -valor;
+            saldo = saldo - valor;
             return true;
         }
         else

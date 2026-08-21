@@ -4,21 +4,22 @@ public class ContaCorrente extends Conta
 
    public ContaCorrente(){}
 
-    public ContaCorrente(int agencia, int Conta, double saldo, double limite) {
+    public ContaCorrente(int agencia, int Conta, double saldo, double limite) 
+    {
         super(agencia, Conta, saldo);
         this.limite= limite;
     }
 
-    public double getContaCorrente()
-    {return limite;}
+    public void atualizarLimite(double limite)
+    {   if(limite>=0)
+        {
+            this.limite= limite;
+        }
+    }    
 
-    public double setContaCorrente()
-    {return limite;}
-
-
-
-
-
-
-
+    @Override
+    public String toString ()
+    {
+        return super.toString()+"\nLimite: R$"+limite;
+    }
 }
