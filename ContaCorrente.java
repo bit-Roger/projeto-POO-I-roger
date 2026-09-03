@@ -1,8 +1,6 @@
 public class ContaCorrente extends Conta 
 {
-   private double limite;  
-
-   public ContaCorrente(){}
+   private double limite;
 
     public ContaCorrente(int agencia, int Conta, double saldo, double limite) 
     {
@@ -17,6 +15,7 @@ public class ContaCorrente extends Conta
         }
     }    
 
+
     @Override
     public String toString ()
     {
@@ -30,6 +29,6 @@ public class ContaCorrente extends Conta
 
     public double saldoTotal()
     {
-        return getSaldo() + limite;
+        return ObterSaldo() + limite;
     }
 }

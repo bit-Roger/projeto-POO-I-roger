@@ -31,10 +31,16 @@ public class Conta
     {
         this.saldo+= valor;
     }
+
     boolean debitar(double valor)
     {
         if(valor >0 && valor <= saldo)
         {
+            saldo = saldo - valor;
+            return true;
+        }
+        else if(valor <= saldoTotal())  
+        {   
             saldo = saldo - valor;
             return true;
         }
@@ -44,6 +50,7 @@ public class Conta
             return false;
         }
     }
+
     boolean tranferir (double valor,Conta contaDestino){
        if (debitar(valor)){
            contaDestino.creditar(valor);
