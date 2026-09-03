@@ -10,9 +10,9 @@ public class Main
         c2.debitar(350);
         cc3.debitar(41000);
         
-        System.out.println("O saldo da conta 1 é:"+ c1.getSaldo());
-        System.out.println("O saldo da conta 2 é:"+ c2.getSaldo());
-        System.out.println("O limite da conta 3 é:"+ cc3.definirLimite()+"\nE o saldo da conta 3 é:"+ cc3.getSaldo());
+        System.out.println("O saldo da conta 1 é:"+ c1.ObterSaldo());
+        System.out.println("O saldo da conta 2 é:"+ c2.ObterSaldo());
+        System.out.println("O limite da conta 3 é:"+ cc3.definirLimite()+"\nE o saldo da conta 3 é:"+ cc3.ObterSaldo());
         System.out.println("Juntos são:"+ cc3.saldoTotal());
     }
 }
